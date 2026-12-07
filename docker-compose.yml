@@ -67,6 +67,7 @@ services:
 
   db-proxy:
     image: edoburu/pgbouncer:v1.25.2-p0
+    restart: always
     depends_on:
       - db
     environment:
